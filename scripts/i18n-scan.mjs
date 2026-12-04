@@ -54,6 +54,7 @@ export function scan(html, page) {
     const attrs = m[2];
     const value = m[3];
     if (/\bdata-lang-link=/.test(attrs)) continue;
+    if (/\bdata-source-link=/.test(attrs)) continue;
     if (tag === 'span') {
       const cls = (attrs.match(/\bclass="([^"]*)"/) || [])[1] || '';
       if (!cls.split(/\s+/).some((c) => SPAN_CLASSES.has(c))) continue;

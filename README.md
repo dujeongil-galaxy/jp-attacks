@@ -51,10 +51,10 @@
 
 ## 技术与结构
 
-纯静态 HTML，CSS/JS 全部内联，零外部依赖；支持系统深色模式与 `prefers-reduced-motion`；含 `.nojekyll` 与深色 404，可直接托管 GitHub Pages。中文页是唯一源文案，`en/`、`ja/`、`ko/` 由脚本生成，勿手改。
+纯静态 HTML，CSS/JS 全部内联，零外部依赖；支持系统深色模式与 `prefers-reduced-motion`；含 `.nojekyll` 与深色 404，可直接托管 GitHub Pages。中文页是唯一源文案，`en/`、`ja/`、`ko/` 由脚本生成，勿手改。四语导航末尾均有「源码 / Source / ソースコード / 소스 코드」按钮，直达本仓库。
 
 ```
-index.html / tokyo.html / shenzhen.html / debt.html / note.html   中文源文案（各 5 页）
+index.html / tokyo.html / shenzhen.html / debt.html / note.html   中文源文案（5 页）
 en/ ja/ ko/                                                       生成页（各 5 页，勿手改）
 404.html                                                           自定义 404
 .nojekyll                                                          跳过 Jekyll
@@ -73,10 +73,10 @@ scripts/verify-i18n.mjs                                            校验 + 故�
 ```bash
 node scripts/extract-i18n.mjs   # 页面结构变动时才需要；会重置 zh.json
 node scripts/build-i18n.mjs     # 生成 en/ ja/ ko/ 共 15 页
-node scripts/verify-i18n.mjs    # 须输出 VERIFY OK，故障注入 2/2 detected
+node scripts/verify-i18n.mjs    # 须输出 VERIFY OK，故障注入 3/3 detected
 ```
 
-校验覆盖 209 个键的三语齐全、HTML 标签一致、译文逐条落地、四个语言按钮与 `canonical` / `hreflang` 正确；并故意删键、改错链接，确认每条断言真的会判红。
+校验覆盖 209 个键的三语齐全、HTML 标签一致、译文逐条落地、四个语言按钮、导航源码链接与 `canonical` / `hreflang` 正确；并故意删键、改错链接，确认每条断言真的会判红。
 
 ## 本地预览
 
@@ -99,3 +99,4 @@ Settings → Pages → Source 选 `Deploy from a branch`，分支 `main`、目�
 
 - 2026-12-05：补 README；仓库 About 原为一串问号，已改为可读描述并补上 Website 链接。
 - 2026-12-05：新增英/日/韩三语版本（各 5 页）、页顶语言按钮与构建/校验脚本；README 同步维护说明。
+- 2026-12-05：四语导航栏新增「源码」按钮，点击直达 GitHub 仓库。

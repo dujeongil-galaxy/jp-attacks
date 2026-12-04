@@ -7,6 +7,8 @@ import { PAGES, LANGS, scan } from './i18n-scan.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://dujeongil-galaxy.github.io/jp-attacks/';
+const REPO = 'https://github.com/dujeongil-galaxy/jp-attacks';
+const SOURCE_LABEL = { en: 'Source', ja: 'ソースコード', ko: '소스 코드' };
 
 function dictErrors(zh, dict, lang) {
   const errors = [];
@@ -38,6 +40,13 @@ function pageErrors(html, lang, page, dict) {
     if (current !== /aria-current="page"/.test(link.attrs)) errors.push(lang + '/' + page + ': ' + link.code + ' aria-current wrong');
   }
 
+  const sourceLinks = [...html.matchAll(/<a href="([^"]+)" data-source-link="1">([^<]*)<\/a>/g)];
+  if (sourceLinks.length !== 1) errors.push(lang + '/' + page + ': source nav links ' + sourceLinks.length + ' != 1');
+  for (const link of sourceLinks) {
+    if (link[1] !== REPO) errors.push(lang + '/' + page + ': source nav href ' + link[1] + ' != ' + REPO);
+    if (link[2] !== SOURCE_LABEL[lang]) errors.push(lang + '/' + page + ': source nav label ' + link[2] + ' != ' + SOURCE_LABEL[lang]);
+  }
+
   const canonical = SITE + lang + '/' + page;
   if (!html.includes('<link rel="canonical" href="' + canonical + '">')) errors.push(lang + '/' + page + ': canonical missing');
   for (const code of ['zh', ...LANGS, 'x-default']) {
@@ -60,11 +69,20 @@ function selfTest(zh, dict, html) {
   const wrong = html.replace('data-lang-link="zh" href="../index.html"', 'data-lang-link="zh" href="../zh/index.html"');
   if (wrong === html) throw new Error('fault injection failed: sample link not found');
   if (!pageErrors(wrong, 'en', 'index.html', dict).some((e) => e.includes('href'))) throw new Error('fault injection failed: wrong href not detected');
-  console.log('fault injection: 2/2 detected');
+
+  const wrongSource = html.replace(REPO, 'https://github.com/wrong/repo');
+  if (wrongSource === html) throw new Error('fault injection failed: source link not found');
+  if (!pageErrors(wrongSource, 'en', 'index.html', dict).some((e) => e.includes('source nav href'))) throw new Error('fault injection failed: wrong source href not detected');
+  console.log('fault injection: 3/3 detected');
 }
 
 const zh = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/zh.json'), 'utf8'));
 const errors = [];
+for (const page of PAGES) {
+  const zhHtml = fs.readFileSync(path.join(ROOT, page), 'utf8');
+  const links = [...zhHtml.matchAll(/<a href="([^"]+)" data-source-link="1">源码<\/a>/g)];
+  if (links.length !== 1 || links[0][1] !== REPO) errors.push('zh/' + page + ': source nav link missing or wrong');
+}
 for (const lang of LANGS) {
   const dict = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets', lang + '.json'), 'utf8'));
   errors.push(...dictErrors(zh, dict, lang));

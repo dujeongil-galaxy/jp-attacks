@@ -119,6 +119,7 @@
     <a href="./shenzhen.html">Shenzhen schoolboy stabbing</a>
     <a href="./debt.html">Unpaid blood debt</a>
     <a href="./note.html">Editorial Note</a>
+    <a href="https://github.com/dujeongil-galaxy/jp-attacks" data-source-link="1">Source</a>
   </div>
 </nav>
 <div class="langbar wrap" role="group" aria-label="Language switcher">
@@ -187,7 +188,7 @@
 
 <script>
   // No external dependencies: only tracks the nav highlight; the page remains readable with JS off.
-  document.querySelectorAll('nav.top a').forEach(function(a){
+  document.querySelectorAll('nav.top a:not([data-source-link])').forEach(function(a){
     a.addEventListener('click',function(){
       document.querySelectorAll('nav.top a').forEach(function(x){x.removeAttribute('aria-current');});
       a.setAttribute('aria-current','page');
