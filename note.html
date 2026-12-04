@@ -62,6 +62,15 @@
   footer.site a{color:var(--accent);text-decoration:none}
   .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block}
   @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+
+  .langbar{display:flex;justify-content:flex-end;align-items:center;gap:6px;flex-wrap:wrap;padding:12px 20px 0}
+  .langbar .label{font-size:12px;letter-spacing:.08em;color:var(--muted);margin-right:2px}
+  .langbar a{font-size:12px;font-weight:700;text-decoration:none;color:var(--muted);padding:5px 12px;border-radius:999px;
+    border:1px solid var(--line);background:var(--card);transition:background .15s ease,color .15s ease,border-color .15s ease}
+  .langbar a:hover{color:var(--accent);border-color:var(--ring)}
+  .langbar a.is-current{background:var(--accent);border-color:var(--accent);color:#fff}
+  .langbar .lang-short{display:none}
+  @media (max-width:600px){.langbar{justify-content:center}.langbar .lang-long{display:none}.langbar .lang-short{display:inline}}
 </style>
 </head>
 <body>
@@ -74,6 +83,14 @@
     <a href="./note.html" aria-current="page">编前说明</a>
   </div>
 </nav>
+<div class="langbar wrap" role="group" aria-label="语言切换">
+  <span class="label">语言</span>
+  <a data-lang-link="zh" href="./index.html" lang="zh" class="is-current" aria-current="page"><span class="lang-long">中文</span><span class="lang-short" aria-hidden="true">CN</span></a>
+  <a data-lang-link="en" href="./en/index.html" lang="en"><span class="lang-long">English</span><span class="lang-short" aria-hidden="true">EN</span></a>
+  <a data-lang-link="ja" href="./ja/index.html" lang="ja"><span class="lang-long">日本語</span><span class="lang-short" aria-hidden="true">JA</span></a>
+  <a data-lang-link="ko" href="./ko/index.html" lang="ko"><span class="lang-long">한국어</span><span class="lang-short" aria-hidden="true">KR</span></a>
+</div>
+
 
 <main class="wrap">
   <div class="crumb"><a href="./index.html">事件首页</a> › 编前说明</div>

@@ -8,6 +8,17 @@
 
 > 通过 Pages 地址打开 `/README.md` 拿到的是纯文本，看不到排版；要看渲染效果请走上面第二个链接。
 
+## 四种语言
+
+| 语言 | 地址 |
+| --- | --- |
+| 中文（唯一源文案） | https://dujeongil-galaxy.github.io/jp-attacks/ |
+| English | https://dujeongil-galaxy.github.io/jp-attacks/en/ |
+| 日本語 | https://dujeongil-galaxy.github.io/jp-attacks/ja/ |
+| 한국어 | https://dujeongil-galaxy.github.io/jp-attacks/ko/ |
+
+每页顶部有「中文 / EN / 日本語 / 한국어」按钮：原生链接、无 JS 依赖，当前语言高亮，窄屏自动改短标签（CN / EN / JA / KR）。四语各有独立的最终文案与 `canonical` / `hreflang`，关掉 JavaScript 也能读。
+
 ## 页面
 
 **`index.html` — 事件首页**
@@ -40,17 +51,32 @@
 
 ## 技术与结构
 
-纯静态 HTML，CSS/JS 全部内联，零外部依赖；支持系统深色模式与 `prefers-reduced-motion`；含 `.nojekyll` 与深色 404，可直接托管 GitHub Pages。五页导航与页脚保持一致。
+纯静态 HTML，CSS/JS 全部内联，零外部依赖；支持系统深色模式与 `prefers-reduced-motion`；含 `.nojekyll` 与深色 404，可直接托管 GitHub Pages。中文页是唯一源文案，`en/`、`ja/`、`ko/` 由脚本生成，勿手改。
 
 ```
-index.html     事件首页（入口卡 + 全站口径）
-tokyo.html     东京推人案记录
-shenzhen.html  深圳刺童案记录
-debt.html      战后追责背景
-note.html      编前说明：口径、来源、免责
-404.html       自定义 404
-.nojekyll      让 GitHub Pages 跳过 Jekyll
+index.html / tokyo.html / shenzhen.html / debt.html / note.html   中文源文案（各 5 页）
+en/ ja/ ko/                                                       生成页（各 5 页，勿手改）
+404.html                                                           自定义 404
+.nojekyll                                                          跳过 Jekyll
+assets/zh.json                                                     从中文页抽取的键表
+assets/en.json / ja.json / ko.json                                 三语译文
+scripts/i18n-scan.mjs                                              共用扫描器
+scripts/extract-i18n.mjs                                           生成 zh.json
+scripts/build-i18n.mjs                                             生成三语页
+scripts/verify-i18n.mjs                                            校验 + 故障注入自检
 ```
+
+## 改文案之后
+
+中文只改根目录五张源页；译文只改 `assets/<lang>.json`。源码结构变动后重抽键表并补齐译文，最后重建、校验：
+
+```bash
+node scripts/extract-i18n.mjs   # 页面结构变动时才需要；会重置 zh.json
+node scripts/build-i18n.mjs     # 生成 en/ ja/ ko/ 共 15 页
+node scripts/verify-i18n.mjs    # 须输出 VERIFY OK，故障注入 2/2 detected
+```
+
+校验覆盖 209 个键的三语齐全、HTML 标签一致、译文逐条落地、四个语言按钮与 `canonical` / `hreflang` 正确；并故意删键、改错链接，确认每条断言真的会判红。
 
 ## 本地预览
 
@@ -72,3 +98,4 @@ Settings → Pages → Source 选 `Deploy from a branch`，分支 `main`、目�
 ## 变更记录
 
 - 2026-12-05：补 README；仓库 About 原为一串问号，已改为可读描述并补上 Website 链接。
+- 2026-12-05：新增英/日/韩三语版本（各 5 页）、页顶语言按钮与构建/校验脚本；README 同步维护说明。
