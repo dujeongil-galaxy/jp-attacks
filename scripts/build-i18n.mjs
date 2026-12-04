@@ -10,7 +10,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://dujeongil-galaxy.github.io/jp-attacks/';
 const HTML_LANG = { en: 'en', ja: 'ja', ko: 'ko' };
 const ARIA_LANG = { en: 'Language switcher', ja: '言語切り替え', ko: '언어 전환' };
-const FOOT_LANG = { en: 'Nav:', ja: 'ナビ：', ko: '탐색:' };
+const FOOT_LANG = { en: 'Nav: ', ja: 'ナビ：', ko: '탐색: ' };
 /* 少数不在可扫描块里的固定串（品牌、页脚、注释），按语言直接替换。 */
 const EXTRA = {
   en: [
