@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>404 · 页面不存在</title>
+<style>
+  :root{--bg1:#0b0f11; --bg2:#0d1412; --bg3:#0a0e12;
+    --blob1:rgba(80,110,130,.12); --blob2:rgba(40,120,90,.12); --vignette:rgba(0,0,0,.4);
+    --fg:#e6eae9; --muted:#98a3a1; --card:#12181a; --card2:#161d1f;
+    --line:#232c2c; --accent:#3aa37e; --ring:rgba(58,163,126,.22); --danger:#c8705f;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 20px 50px rgba(0,0,0,.42)}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:
+      radial-gradient(1100px 560px at 88% -8%, var(--blob1), transparent 60%),
+      radial-gradient(920px 500px at -8% 108%, var(--blob2), transparent 55%),
+      linear-gradient(165deg, var(--bg1) 0%, var(--bg2) 48%, var(--bg3) 100%);
+    background-attachment:fixed;color:var(--fg);min-height:100vh;display:flex;flex-direction:column;position:relative;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.7;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(125% 120% at 50% -6%, transparent 62%, var(--vignette) 100%)}
+  main,footer{position:relative;z-index:1}
+  .wrap{max-width:640px;margin:0 auto;padding:0 22px;width:100%}
+  main{flex:1;display:flex;align-items:center;padding:60px 0}
+  .code{font-size:70px;font-weight:800;letter-spacing:.04em;line-height:1;margin:0;
+    background:linear-gradient(120deg,var(--accent),#7fd6b4);-webkit-background-clip:text;background-clip:text;color:transparent}
+  h1{font-size:22px;margin:14px 0 8px;color:var(--fg)}
+  p{color:var(--muted);font-size:15px;margin:8px 0}
+  .links{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+  .links a{text-decoration:none;font-size:14px;font-weight:600;color:var(--fg);
+    padding:10px 16px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(180deg,var(--card),var(--card2));
+    box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+  .links a:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--accent)}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block}
+  footer{border-top:1px solid var(--line);padding:18px 0;color:var(--muted);font-size:13px}
+  footer a{color:var(--accent);text-decoration:none}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.links a:hover{transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="wrap">
+    <p class="code">404</p>
+    <h1>这个页面不存在</h1>
+    <p>地址可能有误，或该页已被移动、删除。请从下方回到站内页面。</p>
+    <div class="links">
+      <a href="./index.html">事件首页</a>
+      <a href="./tokyo.html">东京推人</a>
+      <a href="./shenzhen.html">深圳刺童</a>
+      <a href="./debt.html">血债未清</a>
+      <a href="./note.html">编前说明</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap"><span class="dot"></span> 本站纯静态 · 深色 404 · 零外部依赖</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="2026年11月30日东京JR马喰町站：20岁中国籍男学生张雨轩将19岁日本女大学生簗濑遥推下站台致死案记录。">
+<title>东京推人 · 马喰町站站台推落致死案</title>
+<style>
+  :root{
+    --bg1:#eef1f0; --bg2:#e9eef1; --bg3:#eaf0ec;
+    --blob1:rgba(120,150,165,.10); --blob2:rgba(60,120,95,.08); --vignette:rgba(20,32,28,.05);
+    --fg:#1b2226; --muted:#5a656e; --card:#ffffff; --card2:#f6faf8;
+    --line:#e2e7e6; --line2:#d6dedc;
+    --accent:#1f6f5c; --accent-2:#155e4d; --accent-soft:#e7f1ee; --ring:rgba(31,111,92,.16);
+    --danger:#9c3a2c; --danger-soft:#f6e8e4;
+    --shadow:0 1px 2px rgba(16,32,28,.05),0 16px 44px rgba(16,32,28,.10);
+    --shadow-sm:0 1px 2px rgba(16,32,28,.06),0 6px 16px rgba(16,32,28,.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg1:#0b0f11; --bg2:#0d1412; --bg3:#0a0e12;
+      --blob1:rgba(80,110,130,.10); --blob2:rgba(40,120,90,.10); --vignette:rgba(0,0,0,.35);
+      --fg:#e6eae9; --muted:#98a3a1; --card:#12181a; --card2:#161d1f;
+      --line:#232c2c; --line2:#2b3634;
+      --accent:#3aa37e; --accent-2:#2f8f6d; --accent-soft:#12241d; --ring:rgba(58,163,126,.22);
+      --danger:#c8705f; --danger-soft:#241411;
+      --shadow:0 1px 2px rgba(0,0,0,.45),0 20px 50px rgba(0,0,0,.42);
+      --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 8px 20px rgba(0,0,0,.32);
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:
+      radial-gradient(1100px 560px at 88% -8%, var(--blob1), transparent 60%),
+      radial-gradient(920px 500px at -8% 108%, var(--blob2), transparent 55%),
+      linear-gradient(165deg, var(--bg1) 0%, var(--bg2) 48%, var(--bg3) 100%);
+    background-attachment:fixed;color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.78;-webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh;position:relative}
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(125% 120% at 50% -6%, transparent 62%, var(--vignette) 100%)}
+  main,footer.site{position:relative;z-index:1}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+  nav.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg2) 78%,transparent);
+    backdrop-filter:saturate(1.3) blur(10px);border-bottom:1px solid var(--line)}
+  nav.top .wrap{display:flex;gap:6px;flex-wrap:wrap;padding:10px 20px}
+  nav.top a{text-decoration:none;font-size:14px;font-weight:600;padding:6px 13px;border-radius:999px;color:var(--muted);transition:background .15s ease,color .15s ease}
+  nav.top a:hover{background:var(--accent-soft);color:var(--accent)}
+  nav.top a[aria-current="page"]{background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 0 0 1px var(--ring)}
+  .crumb{font-size:13px;color:var(--muted);margin:22px 0 4px}
+  .crumb a{color:var(--accent);text-decoration:none}
+  h1.title{font-size:27px;margin:8px 0 8px;line-height:1.4;color:var(--fg)}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+  .chip{font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;
+    background:var(--card);color:var(--accent);border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+  .chip.d{background:var(--danger-soft);color:var(--danger);border-color:transparent}
+  .facts{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:18px;padding:6px 18px;margin:8px 0 24px;box-shadow:var(--shadow)}
+  .facts dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:16px 0}
+  .facts dt{color:var(--muted);font-size:14px;white-space:nowrap}
+  .facts dd{margin:0;font-size:14px}
+  .facts .name{font-weight:700}
+  h2.sec{font-size:19px;margin:30px 0 8px;padding-bottom:8px;border-bottom:1px solid var(--line);position:relative}
+  h2.sec::after{content:"";position:absolute;left:0;bottom:-1px;width:44px;height:2px;background:linear-gradient(90deg,var(--accent),transparent)}
+  h2.sec .no{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:8px;font-weight:800}
+  p{margin:12px 0}
+  blockquote{margin:16px 0;padding:14px 18px;background:linear-gradient(180deg,var(--card),var(--card2));
+    border:1px solid var(--line);border-left:3px solid var(--accent);
+    border-radius:14px;font-size:15px;color:var(--fg);box-shadow:var(--shadow-sm)}
+  .quote-src{display:block;margin-top:6px;font-size:12px;color:var(--muted)}
+  .src{font-size:12px;color:var(--muted)}
+  ul.tight{padding-left:20px}
+  ul.tight li{margin:6px 0}
+  .callout{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-left:3px solid var(--danger);
+    padding:16px 18px;border-radius:14px;font-size:14px;color:var(--fg);margin:22px 0;box-shadow:var(--shadow-sm)}
+  .disc{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+    font-size:13px;color:var(--muted);margin:24px 0}
+  .pager{display:flex;justify-content:space-between;gap:12px;margin:30px 0 8px}
+  .pager a{text-decoration:none;font-size:14px;font-weight:600;color:var(--accent);padding:9px 14px;
+    border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:var(--shadow-sm);transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+  .pager a:hover{transform:translateY(-2px);border-color:var(--ring);box-shadow:0 6px 18px rgba(16,32,28,.12)}
+  footer.site{margin-top:34px;border-top:1px solid var(--line);padding:22px 0 46px;color:var(--muted);font-size:13px}
+  footer.site a{color:var(--accent);text-decoration:none}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block}
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none!important;transition:none!important}
+    .card:hover,.pager a:hover{transform:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<nav class="top">
+  <div class="wrap">
+    <a href="./index.html">事件首页</a>
+    <a href="./tokyo.html" aria-current="page">东京推人</a>
+    <a href="./shenzhen.html">深圳刺童</a>
+    <a href="./debt.html">血债未清</a>
+    <a href="./note.html">编前说明</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="crumb"><a href="./index.html">事件首页</a> › 东京推人</div>
+  <h1 class="title">东京马喰町站：把陌生女大学生推下站台的人</h1>
+  <div class="meta">
+    <span class="chip d">恶性 · 致死</span>
+    <span class="chip">2026-11-30</span>
+    <span class="chip">日本东京 · JR 总武快速线 马喰町站</span>
+  </div>
+
+  <div class="facts">
+    <dl>
+      <dt>遇害者</dt><dd><span class="name">簗濑遥</span>，19 岁，大学一年级学生，家住千叶县四街道市。</dd>
+      <dt>嫌疑人</dt><dd><span class="name">张雨轩</span>，20 岁，中国籍，东京都台东区一所日语学校学生，2026 年 10 月前后赴日。</dd>
+      <dt>关系</dt><dd>两人此前素不相识，事发前没有任何交谈。</dd>
+      <dt>现状</dt><dd>嫌疑人被当场逮捕，罪名由"杀人未遂"改为"杀人"，案件移交检方；警方就其刑事责任能力进行精神鉴定。</dd>
+    </dl>
+  </div>
+
+  <h2 class="sec"><span class="no">01</span>事发经过</h2>
+  <p>2026 年 11 月 30 日 18 时 40 分前后，正值东京下班放学晚高峰。马喰町站（JR 总武快速线）2 号站台上，约 50 名乘客候车，每节车厢对应位置前约 3 至 4 人排队。簗濑遥站在最后一节车厢候车队伍的最前方，张雨轩排在她身后。</p>
+  <p>一列由神奈川县大船开往千叶县津田沼方向的快速列车进站时，张雨轩突然从背后伸出双手，将簗濑遥推落轨道。她随即被进站列车撞击，当场确认死亡。18 时 42 分，现场有人报警："有人把人推下站台了。"警视厅久松警署赶到现场，经目击者指认后当场将其逮捕，最初以杀人未遂嫌疑现行逮捕，随后改按杀人展开调查。</p>
+  <p class="src">站台位于地下五层，事发时该站尚未安装站台屏蔽门（据 JR 东日本官网信息）。</p>
+
+  <h2 class="sec"><span class="no">02</span>监控与供述：带有预谋</h2>
+  <p>警方调取的站台监控拍下了他从背后推人的完整过程。据报道，张雨轩当场承认所为，被告知将实施逮捕时仅回答"知道了"。</p>
+  <blockquote>
+    "我用双手从背后推了一名素不相识的女子的背。""我是抱着让她撞上电车的打算推她的，也清楚人被电车撞到会死。"
+    <span class="quote-src">—— 嫌疑人向警方的供述（据 TBS、共同社、NHK 等转述）</span>
+  </blockquote>
+  <p>监控还显示，案发前他曾在站台上徘徊约 15 分钟，警方怀疑他在寻找下手目标。多项供述指向蓄谋：</p>
+  <ul class="tight">
+    <li>他知道京叶线、总武线快速存在未装站台门的车站，<strong>特意挑选没有屏蔽门的车站</strong>下手。</li>
+    <li>他先乘京叶线到八丁堀站，再折返东京站换乘总武线快速往千叶方向，原打算在前一站新日本桥站下车，因车厢人多未能下车，最终在马喰町站下车作案。</li>
+    <li>选目标时想的是"<strong>比我个子矮的女性，应该不会反抗</strong>"，并称"<strong>是女性就行，谁都可以</strong>"。</li>
+  </ul>
+
+  <h2 class="sec"><span class="no">03</span>动机：为"见到母亲"</h2>
+  <p>据警方公布的讯问内容，案发前约两个半小时（当天下午 4 时左右），张雨轩致电身在中国的母亲，希望对方赴日看望，遭到拒绝。同宿舍的中国籍男子称，两人在电话中发生争执，张雨轩以"想死/跳楼"相要挟，母亲回答"随便你"。</p>
+  <blockquote>
+    "我以为只要闹出事情，就能见到在中国的母亲。""我以为只要杀了人被判死刑，就能见到母亲了。"
+    <span class="quote-src">—— 嫌疑人向警方的供述（据 NHK、FNN、产经等转述）</span>
+  </blockquote>
+  <p>据报道，他曾考虑从公寓跳楼，但不愿承受身体上的痛苦，于是转向"通过杀害他人让自己被判死刑"。张雨轩喜欢日本电车和动漫，曾梦想成为列车乘务员，为赴日留学而来；来日后因听不懂日语课程而时常情绪低落。此前他曾两次要求母亲赴日，母亲均当天赶到，最近一次是 11 月 20 日至 27 日。另有报道称他供述来日前曾在国内殴打父母。家庭背景、精神状态与具体动机，警方仍在进一步调查。</p>
+
+  <h2 class="sec"><span class="no">04</span>影响与后续</h2>
+  <ul class="tight">
+    <li>JR 总武快速线东京站至千叶站区间双向一度停运至当晚 20 时过后；8 趟列车停运、28 趟延误（最长 1 小时 26 分），约 3.8 万名乘客受影响。</li>
+    <li>马喰町站 1 号、2 号站台已列入 JR 东日本屏蔽门整备计划，安排在 2028 财年度结束前完成。</li>
+    <li>案发次日，陆续有民众前往站台献花、摆放点心悼念；其中一束花的留言写道："作为一名同样来自中国的留学生，我对这起极其残酷的事件深感悲痛和愤怒，衷心祈愿逝者安息。"</li>
+    <li>中国的网络舆论并不一致：微博热搜上有谴责嫌疑人、担心"给中国人丢脸""别回来了""杀人偿命就地执行"的声音；但也有大量中国留学生和在日华人担心被牵连、蒙羞。两种情绪同时存在。</li>
+    <li>更不可忽视的是另一股暗流——部分社交平台上，对这类袭击幸灾乐祸、叫好乃至"复仇"式的言论并不罕见，带有明显的反日情绪。这也是把本案与深圳案放在一起看时绕不开的背景。</li>
+  </ul>
+
+  <div class="callout">
+    <strong>关于"是否针对日本人"：</strong>此案嫌疑人本身即中国籍，其公开供述指向"是女性谁都行""为见母亲/求判死刑"，并未表明因受害者是日本人而下手。因此本案与深圳案不同，<strong>现有报道不支持"针对日本人"的动机定性</strong>；但它同属"日本受害者无辜遇害"的恶性事件，故与深圳案一并记录。
+  </div>
+
+  <div class="callout" style="border-left-color:var(--danger)">
+    <strong>编者按（本站立场）：</strong>就这名凶手而言，查到的动机是"求判死刑见母亲"，并非因受害者是日本人而下手。但把他和深圳案、和评论区里为一桩谋杀叫好的人放在一起看，问题很清楚：该算的账要算在日本军国主义和拒不反省的人头上，而不是拿去换一名候车的女大学生、一名放学的孩子。对无辜日本平民动刀、为其叫好，是把仇恨错泼向同样无辜的人。此为站长的编辑立场，独立于上文司法层面的动机认定。
+  </div>
+
+  <div class="disc">
+    本页事实以日本 NHK、共同社、TBS、产经新闻、朝日新闻、FNN、《每日新闻》及 JR 东日本官方信息为据，整理自 2026-11-30 至 2026-12-04 的公开报道；中国大陆媒体仅作线索。凡属嫌疑人供述、作案动机、刑事责任能力等内容，均为日媒/警方通报的转述，不代表司法机关最终认定。
+  </div>
+
+  <div class="pager">
+    <a href="./index.html">← 事件首页</a>
+    <a href="./shenzhen.html">深圳刺童 →</a>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><span class="dot"></span> 本站纯静态 · CSS/JS 内联 · 零外部依赖</div>
+    <div style="margin-top:6px">
+      导航：<a href="./index.html">事件首页</a> ·
+      <a href="./tokyo.html">东京推人</a> ·
+      <a href="./shenzhen.html">深圳刺童</a> ·
+      <a href="./debt.html">血债未清</a> ·
+      <a href="./note.html">编前说明</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

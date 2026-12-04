@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="编前说明：本站收录两起日本受害者事件的口径、来源与免责声明。">
+<title>编前说明 · 口径与来源</title>
+<style>
+  :root{
+    --bg1:#eef1f0; --bg2:#e9eef1; --bg3:#eaf0ec;
+    --blob1:rgba(120,150,165,.10); --blob2:rgba(60,120,95,.08); --vignette:rgba(20,32,28,.05);
+    --fg:#1b2226; --muted:#5a656e; --card:#ffffff; --card2:#f6faf8;
+    --line:#e2e7e6; --line2:#d6dedc;
+    --accent:#1f6f5c; --accent-2:#155e4d; --accent-soft:#e7f1ee; --ring:rgba(31,111,92,.16);
+    --danger:#9c3a2c; --danger-soft:#f6e8e4;
+    --shadow:0 1px 2px rgba(16,32,28,.05),0 16px 44px rgba(16,32,28,.10);
+    --shadow-sm:0 1px 2px rgba(16,32,28,.06),0 6px 16px rgba(16,32,28,.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg1:#0b0f11; --bg2:#0d1412; --bg3:#0a0e12;
+      --blob1:rgba(80,110,130,.10); --blob2:rgba(40,120,90,.10); --vignette:rgba(0,0,0,.35);
+      --fg:#e6eae9; --muted:#98a3a1; --card:#12181a; --card2:#161d1f;
+      --line:#232c2c; --line2:#2b3634;
+      --accent:#3aa37e; --accent-2:#2f8f6d; --accent-soft:#12241d; --ring:rgba(58,163,126,.22);
+      --danger:#c8705f; --danger-soft:#241411;
+      --shadow:0 1px 2px rgba(0,0,0,.45),0 20px 50px rgba(0,0,0,.42);
+      --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 8px 20px rgba(0,0,0,.32);
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:
+      radial-gradient(1100px 560px at 88% -8%, var(--blob1), transparent 60%),
+      radial-gradient(920px 500px at -8% 108%, var(--blob2), transparent 55%),
+      linear-gradient(165deg, var(--bg1) 0%, var(--bg2) 48%, var(--bg3) 100%);
+    background-attachment:fixed;color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.78;-webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh;position:relative}
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(125% 120% at 50% -6%, transparent 62%, var(--vignette) 100%)}
+  main,footer.site{position:relative;z-index:1}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+  nav.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg2) 78%,transparent);
+    backdrop-filter:saturate(1.3) blur(10px);border-bottom:1px solid var(--line)}
+  nav.top .wrap{display:flex;gap:6px;flex-wrap:wrap;padding:10px 20px}
+  nav.top a{text-decoration:none;font-size:14px;font-weight:600;padding:6px 13px;border-radius:999px;color:var(--muted);transition:background .15s ease,color .15s ease}
+  nav.top a:hover{background:var(--accent-soft);color:var(--accent)}
+  nav.top a[aria-current="page"]{background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 0 0 1px var(--ring)}
+  .crumb{font-size:13px;color:var(--muted);margin:22px 0 4px}
+  .crumb a{color:var(--accent);text-decoration:none}
+  h1.title{font-size:27px;margin:8px 0 14px;line-height:1.4;color:var(--fg)}
+  h2.sec{font-size:18px;margin:28px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--line);position:relative}
+  h2.sec::after{content:"";position:absolute;left:0;bottom:-1px;width:44px;height:2px;background:linear-gradient(90deg,var(--accent),transparent)}
+  p{margin:12px 0}
+  ul.tight{padding-left:20px}
+  ul.tight li{margin:8px 0}
+  .box{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-left:3px solid var(--accent);
+    padding:16px 18px;border-radius:14px;font-size:14px;margin:16px 0;box-shadow:var(--shadow-sm)}
+  .box.d{border-left-color:var(--danger)}
+  footer.site{margin-top:34px;border-top:1px solid var(--line);padding:22px 0 46px;color:var(--muted);font-size:13px}
+  footer.site a{color:var(--accent);text-decoration:none}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="top">
+  <div class="wrap">
+    <a href="./index.html">事件首页</a>
+    <a href="./tokyo.html">东京推人</a>
+    <a href="./shenzhen.html">深圳刺童</a>
+    <a href="./debt.html">血债未清</a>
+    <a href="./note.html" aria-current="page">编前说明</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="crumb"><a href="./index.html">事件首页</a> › 编前说明</div>
+  <h1 class="title">编前说明</h1>
+
+  <h2 class="sec">收录范围</h2>
+  <p>本站收录两起恶性事件，共同点是：<strong>行凶者为中国籍，受害者为日本籍</strong>。两起案件各自独立成页，本页只交代口径与来源。</p>
+  <ul class="tight">
+    <li><a href="./tokyo.html">东京推人</a>：2026-11-30，东京 JR 马喰町站，19 岁日本女大学生被推下站台致死。</li>
+    <li><a href="./shenzhen.html">深圳刺童</a>：2024-09-18，深圳日本人学校门口，10 岁日本男童被持刀刺死。</li>
+    <li><a href="./debt.html">血债未清</a>：战后对日追责为什么半途而废——从东京审判到1972放弃赔偿，再到731幸存者诉讼被终审驳回。</li>
+  </ul>
+
+  <h2 class="sec">定性口径</h2>
+  <div class="box d">
+    <strong>深圳案：对无辜日本平民下手。</strong>行凶者在"九·一八"纪念日，专门锁定日本人学校上下学的孩子——一个手无寸铁的 10 岁日本儿童。按国籍挑选最弱者下死手，是针对无辜平民的恶意，也是本站要记录、要谴责的。
+  </div>
+  <div class="box">
+    <strong>东京案：如实标注。</strong>嫌疑人本身即中国籍，其公开供述为"是女性谁都行""想借杀人被判死刑去见母亲"，现有报道不支持单就这名凶手的"针对日本人"动机定性。本案以"日本受害者无辜遇害"的恶性事件收录，动机按报道原文呈现。
+  </div>
+  <div class="box d">
+    <strong>编者按（站长立场）：</strong>愤怒是正当的，但要有对象。该被追究、被记恨的是<strong>日本军国主义</strong>及其战后的拒不反省——侵略与殖民的罪责、参拜与篡改教科书的动作，这些是一笔笔没算清的历史账。可这两起案子里的刀和手，挥向的是候车的女大学生、上学路上的十岁孩子，都是手无寸铁的日本<strong>平民</strong>。对无辜者下死手、甚至为杀人叫好，不是反军国主义，而是把仇恨错泼到同样无辜的人身上。此为站长的编辑立场，与上文记录的司法动机认定分列，互不替代。
+  </div>
+  <div class="box">
+    <strong>关于"该恨谁、恨到什么程度"：</strong>即便在最残酷的战争中，美军在对日本城市轰炸前也空投传单、警告平民疏散——至少在形式上，把军事目标与无辜平民分开。连战时都还认这条线，那么对着放学的孩子下杀手、在评论区为一桩谋杀叫好，就谈不上任何"复仇的正义"，只是把戾气泼向最不该承受的人。本站的态度：记住历史、追究军国主义，但不把账算到普通日本人头上，更不为杀害平民叫好。
+  </div>
+  <div class="box">
+    <strong>站长手记：</strong>站长看到针对无辜日本平民的袭击，加上评论区一片叫好，情绪上想骂人，是人之常情——愤怒本身不丢人。但账要算对：该恨的是军国主义和拒不反省，不是普通日本人，更不是拿孩子的命来泄愤。我知道有理性的、不是所有人都那样。情绪归情绪，落到站里的字，咱还是按"哪些是事实、哪些是立场"分开写。
+  </div>
+
+  <h2 class="sec">关于事实与来源</h2>
+  <p>页面中的时间、地点、身份、抓捕、起诉、判决、执行等，以日本媒体（NHK、共同社、TBS、产经、朝日、FNN、《每日新闻》）、警方通报与法院判决信息为主要依据；凡属嫌疑人供述、动机、刑事责任能力等内容，为媒体转述，不代表司法机关最终认定。个别网传细节（如嫌疑人籍贯、家庭往事）以"据报道/网传"标注，未逐一独立核实。</p>
+  <p>中国大陆媒体（观察者网、封面新闻、新浪、腾讯、网易等）仅作线索，用于补充中日官方口径，不作为事实定论的依据。中国外交部例行记者会实录、深圳市公安局南山分局通报为官方文书，单独标注。</p>
+
+  <h2 class="sec">免责</h2>
+  <div class="box">
+    本站为个人记录与评论性质的静态站点，不代表任何机构立场。暴力伤害无辜生命，无论行凶者或受害者国籍为何，都应被谴责。记录这些事件，是为了记住受害者、追究施害者，而非煽动对任何族群的仇恨。
+  </div>
+
+  <div class="box" style="border-left-color:var(--line)">
+    技术：纯静态 HTML，CSS/JS 全部内联，零外部依赖；支持深色模式与 <code>prefers-reduced-motion</code>；含 <code>.nojekyll</code> 与深色 404，可直接托管 GitHub Pages。
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><span class="dot"></span> 本站纯静态 · CSS/JS 内联 · 零外部依赖</div>
+    <div style="margin-top:6px">
+      导航：<a href="./index.html">事件首页</a> ·
+      <a href="./tokyo.html">东京推人</a> ·
+      <a href="./shenzhen.html">深圳刺童</a> ·
+      <a href="./debt.html">血债未清</a> ·
+      <a href="./note.html">编前说明</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

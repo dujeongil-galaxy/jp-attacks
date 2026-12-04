@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="两起中国籍行凶者针对日本受害者的恶性事件记录：东京马喰町站台推人致死案、深圳九一八刺童案。">
+<title>事件首页 · 针对日本受害者的两起恶性事件</title>
+<style>
+  :root{
+    --bg1:#eef1f0; --bg2:#e9eef1; --bg3:#eaf0ec;
+    --blob1:rgba(120,150,165,.10); --blob2:rgba(60,120,95,.08); --vignette:rgba(20,32,28,.05);
+    --fg:#1b2226; --muted:#5a656e; --card:#ffffff; --card2:#f6faf8;
+    --line:#e2e7e6; --line2:#d6dedc;
+    --accent:#1f6f5c; --accent-2:#155e4d; --accent-soft:#e7f1ee; --ring:rgba(31,111,92,.16);
+    --danger:#9c3a2c; --danger-soft:#f6e8e4;
+    --shadow:0 1px 2px rgba(16,32,28,.05),0 16px 44px rgba(16,32,28,.10);
+    --shadow-sm:0 1px 2px rgba(16,32,28,.06),0 6px 16px rgba(16,32,28,.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg1:#0b0f11; --bg2:#0d1412; --bg3:#0a0e12;
+      --blob1:rgba(80,110,130,.10); --blob2:rgba(40,120,90,.10); --vignette:rgba(0,0,0,.35);
+      --fg:#e6eae9; --muted:#98a3a1; --card:#12181a; --card2:#161d1f;
+      --line:#232c2c; --line2:#2b3634;
+      --accent:#3aa37e; --accent-2:#2f8f6d; --accent-soft:#12241d; --ring:rgba(58,163,126,.22);
+      --danger:#c8705f; --danger-soft:#241411;
+      --shadow:0 1px 2px rgba(0,0,0,.45),0 20px 50px rgba(0,0,0,.42);
+      --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 8px 20px rgba(0,0,0,.32);
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1100px 560px at 88% -8%, var(--blob1), transparent 60%),
+      radial-gradient(920px 500px at -8% 108%, var(--blob2), transparent 55%),
+      linear-gradient(165deg, var(--bg1) 0%, var(--bg2) 48%, var(--bg3) 100%);
+    background-attachment:fixed; color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased; overflow-x:hidden; min-height:100vh; position:relative;
+  }
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(125% 120% at 50% -6%, transparent 62%, var(--vignette) 100%);}
+  a{color:inherit}
+  header.site,main,footer.site{position:relative;z-index:1}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  header.site{padding:42px 0 10px}
+  .brand{display:inline-block;font-size:13px;letter-spacing:.18em;color:var(--accent);font-weight:800;
+    background:var(--accent-soft);padding:6px 14px;border-radius:999px;border:1px solid var(--line)}
+  h1.title{font-size:31px;margin:16px 0 8px;line-height:1.34;letter-spacing:.01em;color:var(--fg)}
+  .sub{color:var(--muted);font-size:15px;margin:0 0 8px}
+  nav.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg2) 78%,transparent);
+    backdrop-filter:saturate(1.3) blur(10px);border-bottom:1px solid var(--line)}
+  nav.top .wrap{display:flex;gap:6px;flex-wrap:wrap;padding:10px 20px}
+  nav.top a{text-decoration:none;font-size:14px;font-weight:600;padding:6px 13px;border-radius:999px;color:var(--muted);
+    transition:background .15s ease,color .15s ease}
+  nav.top a:hover{background:var(--accent-soft);color:var(--accent)}
+  nav.top a[aria-current="page"]{background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 0 0 1px var(--ring)}
+  .lead{font-size:16px;color:var(--fg);margin:28px 0 6px}
+  .note{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-left:3px solid var(--accent);
+    padding:16px 18px;border-radius:14px;color:var(--muted);font-size:14px;margin:24px 0 8px;box-shadow:var(--shadow-sm)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0 8px}
+  @media (max-width:600px){ .grid{grid-template-columns:1fr} }
+  .card{display:block;text-decoration:none;position:relative;background:linear-gradient(180deg,var(--card),var(--card2));
+    border:1px solid var(--line);border-radius:18px;padding:22px 22px 20px;box-shadow:var(--shadow);
+    transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;border-radius:18px 18px 0 0;
+    background:linear-gradient(90deg,var(--accent),var(--accent-2));opacity:.85}
+  .card:hover{transform:translateY(-4px);border-color:var(--ring);box-shadow:0 1px 2px rgba(16,32,28,.06),0 24px 60px rgba(16,32,28,.16)}
+  .card .tag{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:800;
+    letter-spacing:.04em;color:var(--danger);text-transform:uppercase}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+  .dot.red{background:var(--danger)}
+  .card h2{font-size:19px;margin:14px 0 6px}
+  .card .when{font-size:13px;color:var(--muted);margin:0 0 10px}
+  .card p{font-size:14px;color:var(--muted);margin:0}
+  .card .more{margin-top:16px;font-size:13px;font-weight:700;color:var(--accent)}
+  .thread{margin:32px 0 6px;font-size:15px;color:var(--fg)}
+  footer.site{margin-top:42px;border-top:1px solid var(--line);padding:24px 0 48px;
+    color:var(--muted);font-size:13px}
+  footer.site a{color:var(--accent);text-decoration:none}
+  .noscript{display:none}
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none!important;transition:none!important}
+    .card:hover{transform:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="brand">事件记录 · CASES</div>
+    <h1 class="title">针对日本受害者的两起恶性事件</h1>
+    <p class="sub">中国籍行凶者 · 日本受害者 · 逐条待核实的公开报道整理</p>
+  </div>
+</header>
+
+<nav class="top">
+  <div class="wrap">
+    <a href="./index.html" aria-current="page">事件首页</a>
+    <a href="./tokyo.html">东京推人</a>
+    <a href="./shenzhen.html">深圳刺童</a>
+    <a href="./debt.html">血债未清</a>
+    <a href="./note.html">编前说明</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <p class="lead">首页只作入口。两起事件各自独立成页，外加战后追责史的背景梳理，一并点开看。</p>
+
+  <div class="grid">
+    <a class="card" href="./tokyo.html">
+      <span class="tag"><span class="dot red"></span>站台推落 · 致死</span>
+      <h2>东京马喰町站推人案</h2>
+      <p class="when">2026-11-30 · 日本东京 · JR 总武快速线</p>
+      <p>20 岁中国籍日语学校男学生，将素不相识的 19 岁日本女大学生从背后推下站台，遭进站列车撞击身亡。</p>
+      <span class="more">查看完整记录 →</span>
+    </a>
+
+    <a class="card" href="./shenzhen.html">
+      <span class="tag"><span class="dot red"></span>持刀刺童 · 致死</span>
+      <h2>深圳九一八刺童案</h2>
+      <p class="when">2024-09-18 · 中国深圳 · 日本人学校门口</p>
+      <p>44 岁中国男子在深圳日本人学校附近持刀袭击 10 岁日本籍男童，次日不治身亡；凶手已被执行死刑。</p>
+      <span class="more">查看完整记录 →</span>
+    </a>
+  </div>
+
+  <a class="card" href="./debt.html" style="display:block;margin:18px 0 8px">
+    <span class="tag"><span class="dot"></span>历史背景 · 战后清算</span>
+    <h2>血债未清：为什么这笔账没算完</h2>
+    <p class="when">1931–2007 · 东京审判 / 1972放弃赔偿 / 731幸存者诉讼被堵</p>
+    <p>当年不是没还手——十四年抗战、3500万伤亡、东京审判绞死7人。问题是打赢了清算却被腰斩，国家放弃赔偿，幸存者告到日本最高法院被驳回。站长的态度：恨该恨军国主义和拒不反省的人，不是拿刀砍放学的孩子。</p>
+    <span class="more">阅读全文 →</span>
+  </a>
+
+  <p class="thread">把这两件事放在一起，是因为它们指向同一类恶劣：伤害落在毫无防备的日本平民身上。各自的经过、身份与后续，详见对应页面。本站的态度也很明确——该被追究的是日本军国主义及其战后的拒不反省，而不是普通日本人，更不是拿无辜者的命来"泄愤"。</p>
+
+  <div class="note">
+    <strong>口径提示：</strong>本站为个人记录站。嫌疑人动机、刑事责任能力等，凡属"供述/报道"层面的内容均如实标注来源，不代表司法机关最终认定。站长的立场是：记住历史、追究军国主义，但谴责对无辜日本平民的暴力，不为杀害平民叫好。
+  </div>
+
+  <noscript>
+    <div class="note" style="display:block;border-left-color:var(--danger)">
+      当前页面为纯静态 HTML，无需 JavaScript 即可正常浏览全部内容；导航与卡片链接均为原生超链接。
+    </div>
+  </noscript>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><span class="dot"></span> 本站纯静态 · CSS/JS 内联 · 零外部依赖</div>
+    <div style="margin-top:6px">
+      导航：<a href="./index.html">事件首页</a> ·
+      <a href="./tokyo.html">东京推人</a> ·
+      <a href="./shenzhen.html">深圳刺童</a> ·
+      <a href="./debt.html">血债未清</a> ·
+      <a href="./note.html">编前说明</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // 无外部依赖：仅记录导航高亮，禁用 JS 时页面照常可读。
+  document.querySelectorAll('nav.top a').forEach(function(a){
+    a.addEventListener('click',function(){
+      document.querySelectorAll('nav.top a').forEach(function(x){x.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','page');
+    });
+  });
+</script>
+</body>
+</html>
