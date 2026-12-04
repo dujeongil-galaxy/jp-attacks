@@ -1,3 +1,5 @@
+> 语言：**中文** · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
 # 针对日本受害者的两起恶性事件
 
 > 该被追究的是日本军国主义及其战后的拒不反省，而不是普通日本人，更不是拿无辜者的命来“泄愤”。
@@ -18,6 +20,8 @@
 | 한국어 | https://dujeongil-galaxy.github.io/jp-attacks/ko/ |
 
 每页顶部有「中文 / EN / 日本語 / 한국어」按钮：原生链接、无 JS 依赖，当前语言高亮，窄屏自动改短标签（CN / EN / JA / KR）。四语各有独立的最终文案与 `canonical` / `hreflang`，关掉 JavaScript 也能读。
+
+本 README 同样有四个版本：`README.md`（中文源）、`README.en.md`、`README.ja.md`、`README.ko.md`。每份开头都有语言切换链接，点一下就跳到对应语言。GitHub 会按文件名自动识别并渲染，中文那份是源文案，改动先改它。
 
 ## 页面
 
