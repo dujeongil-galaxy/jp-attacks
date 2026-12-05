@@ -14,6 +14,7 @@ const FOOT_LANG = { en: 'Nav: ', ja: 'ナビ：', ko: '탐색: ' };
 /* 少数不在可扫描块里的固定串（品牌、页脚、注释），按语言直接替换。 */
 const EXTRA = {
   en: [
+    ['<div style="font-weight:600;color:#334155;margin-bottom:8px">友情链接</div>', '<div style="font-weight:600;color:#334155;margin-bottom:8px">Friend links</div>'],
     ['事件记录 · CASES', 'Case records · CASES'],
     ['本站纯静态 · CSS/JS 内联 · 零外部依赖', 'Pure static · inline CSS/JS · zero external dependencies'],
     ['// 无外部依赖：仅记录导航高亮，禁用 JS 时页面照常可读。', '// No external dependencies: only tracks the nav highlight; the page remains readable with JS off.'],
@@ -24,6 +25,7 @@ const EXTRA = {
     ['› 编前说明', '› Editorial Note']
   ],
   ja: [
+    ['<div style="font-weight:600;color:#334155;margin-bottom:8px">友情链接</div>', '<div style="font-weight:600;color:#334155;margin-bottom:8px">関連サイト</div>'],
     ['事件记录 · CASES', '事件記録 · CASES'],
     ['本站纯静态 · CSS/JS 内联 · 零外部依赖', '当サイトは純静的 · CSS/JS インライン · 外部依存ゼロ'],
     ['// 无外部依赖：仅记录导航高亮，禁用 JS 时页面照常可读。', '// 外部依存なし：ナビのハイライトのみ記録。JS を無効にしても本文は読めます。'],
@@ -34,6 +36,7 @@ const EXTRA = {
     ['› 编前说明', '› 編集前の説明']
   ],
   ko: [
+    ['<div style="font-weight:600;color:#334155;margin-bottom:8px">友情链接</div>', '<div style="font-weight:600;color:#334155;margin-bottom:8px">관련 사이트</div>'],
     ['事件记录 · CASES', '사건 기록 · CASES'],
     ['本站纯静态 · CSS/JS 内联 · 零外部依赖', '이 사이트는 순수 정적 · CSS/JS 인라인 · 외부 의존성 없음'],
     ['// 无外部依赖：仅记录导航高亮，禁用 JS 时页面照常可读。', '// 외부 의존성 없음: 탐색 강조만 기록하며 JS를 꺼도 본문을 읽을 수 있습니다.'],
