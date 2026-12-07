@@ -1,5 +1,12 @@
 # PITFALLS · jp-attacks
 
+## 2026-12-07 · 译文里的 `<a href>` 外链：href 与标签必须四语原样保留
+
+- **现象**：引导块末尾备注含 `<a href="https://dujeongil-galaxy.github.io/shuangxiugou/notes.html">双休购</a>`。若译文把链接文字本地化却漏掉 `<a href>`，或改动 href，`verify-i18n.mjs` 报 `tag mismatch`。
+- **根因**：校验器按 `<[^>]+>` 抓取标签序列逐字比对 zh 与译文，`<a href="...">` 整个开标签（含 href 字面值）算一个标签。链接文字可换语言，但开标签里的 URL 是标签内容的一部分，不能翻译、不能省略。
+- **写法**：四语译文都保留同一条 `<a href="同一URL">本地化链接文字</a>`；只换尖括号之间的显示文字。本次 en 用 Shuangxiugou、ko 用 솽슈거우、ja 保留双休购，href 四语完全一致。
+- **配套**：仍是老规矩——源页改动后先 `extract-i18n.mjs` 重扫，旧译文按中文文本匹配迁移，只给新增键补译文，再 `build-i18n.mjs` 重建，最后校验。
+
 ## 2026-12-06 · 按位置编号的 i18n 字典：源页一改就错位，且校验器看不出来
 
 - **现象**：中文源页加了几段说明和友链，重建后 en/ja/ko 首页出现 `undefined`，友链全退回中文；但 `verify-i18n.mjs` 全绿。

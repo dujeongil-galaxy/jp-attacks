@@ -1,5 +1,12 @@
 # CHANGELOG · jp-attacks
 
+## 2026-12-07 · `b51973d` · debt.html 加读前引导与延伸阅读链接
+
+- **改动**：中文源页 `debt.html` 顶部（crumb 后、h1 前）新增 `.foreword` 读前引导块三段——告知本页原样保留了针对特定人群的极端表述、划清「经历只解释成因不产生豁免」、点明这些话落在具体的人身上；末尾新增 `.foreword__note` 延伸阅读备注，链接到 shuangxiugou 的 notes.html，并澄清与重庆工作室开发的同名微信小程序无关。配套 CSS（含深色模式变量沿用）。
+- **i18n**：`extract-i18n.mjs` 重扫（223→224 键）；旧译文按中文文本匹配迁移（不按键位数字，见 PITFALLS）；新增 5 条译文（引导三段 + 末尾两点合并进备注段），含 `<a href>` 外链标签四语原样保留；`build-i18n.mjs` 重建 15 页。
+- **验证**：`verify-i18n.mjs` 224 键 × 3 语言全绿、故障注入 7/7；`verify-readme-i18n.mjs` 四语 README 全绿、注入 3/3。
+- **备份**：`D:/WorkBuddy-Cache/tmp/backup-jp-pre-note/`。
+
 ## 2026-12-06 02:38 · `d482a7d` · 全站检查：修复源页与字典脱节导致的重建退化
 
 - **起因**：站长要求全站巡检，不能只修发现问题的哈韩站。本站中文源页 12 月 5 日新增 2 段口径说明与 8 条友链，但 `assets/zh.json` 未重扫；从源页重建 en/ja/ko 首页会产出 `<div class="note">undefined</div>`，友链标题和条目整段退回中文。
