@@ -103,7 +103,7 @@ function selfTest(zh, dict, html) {
 
   const undef = html.replace('data-lang-link="zh"', 'data-lang-link="zh" data-bug="undefined"');
   if (!pageErrors(undef, 'en', 'index.html', dict).some((e) => e.includes('undefined leaked'))) throw new Error('fault injection failed: undefined not detected');
-  const cnHeading = html.replace('Friend links</div>', '友情链接</div>');
+  const cnHeading = html.replace('Friend links</h3>', '友情链接</h3>');
   if (!pageErrors(cnHeading, 'en', 'index.html', dict).some((e) => e.includes('friend-link heading'))) throw new Error('fault injection failed: Chinese heading not detected');
   const stale = Object.assign({}, zh);
   delete stale[Object.keys(zh)[0]];
