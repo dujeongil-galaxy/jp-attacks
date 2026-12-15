@@ -1,5 +1,13 @@
 # PITFALLS · jp-attacks
 
+## 2026-12-15 · 位置编号 i18n 字典 + CRLF/LF：CI 下基线必然判红（a2b7934）
+
+- **现象**：`verify-i18n.mjs` 的 `selfTest` 一进来就抛 `zh.json not in sync with source pages`；本地 Windows checkout（CRLF）和 CI（LF checkout）结论还不一样。本站 i18n 字典的键是位置序号（`index.html.001`…），值是扫中文源页得到的**原始文本片段**，多行值里带着 `\n`/`\r\n`。
+- **根因**：git 全局 `core.autocrlf=true`，仓库 blob 存 LF、Windows 工作区检出 CRLF、CI 检出 LF；字典是早年在 CRLF 工作区扫出来的（值含 `\r\n`），CI 换成 LF 源页后逐字比对必飘（实测 122 处文本漂移、16 个新键、7 个陈旧键）。叠加友链改动顺延了键位，迁移旧译文若仍按「原样值」匹配会大面积漏配、退回中文兜底，被 `verify-i18n` 的「译文不得整段中文」断言判红。
+- **修法**：① 先把整棵文本树归一到 LF，再 `extract-i18n.mjs` 重扫 zh.json；② 迁移旧译文时对键和值都做 `replace(/\r\n/g,'\n')` 归一化后再按中文文本匹配，匹配不到才查手工译文表；③ 新增 `.gitattributes` 写 `* text=auto eol=lf`，让 blob / Windows / CI 三处换行符统一；④ 校验器的故障注入目标随模板标签从 `</div>` 改成 `</h3>`。
+- **验证**：`git commit → clone → autocrlf=true checkout` 往返后 blob 仍是纯 LF，`verify-i18n` 在新检出里全绿——这步必做，只在本机工作区绿不算数。
+- **教训**：按位置编号的字典天生脆；只要源页会加内容，就要把「换行符归一化 + 按文本迁移 + eol=lf 锁定」当成标准动作，别指望 autocrlf 帮你。
+
 ## 2026-12-07 · 译文里的 `<a href>` 外链：href 与标签必须四语原样保留
 
 - **现象**：引导块末尾备注含 `<a href="https://dujeongil-galaxy.github.io/shuangxiugou/notes.html">双休购</a>`。若译文把链接文字本地化却漏掉 `<a href>`，或改动 href，`verify-i18n.mjs` 报 `tag mismatch`。

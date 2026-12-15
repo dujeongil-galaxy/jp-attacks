@@ -1,3 +1,10 @@
+## 2026-12-15 · a2b7934 · 友链区套用根仓库四分类模板
+
+- 五个中文源页（index/tokyo/shenzhen/debt/note）的友链区从旧平铺网格换成根仓库的四分类卡片模板——教程·工具·理财 / 安全·维权·应急 / 社会事件·公共议题 / 数据·观察·随笔，左侧 sticky 分类导航（手机端横排），组内按加入时间从旧到新；每站 21 卡（剔除指向本站自身的那张），源码按钮仍指向本站仓库。
+- 四语页 en/ja/ko 同步重建：新增的分类导航/标题文案与四张新卡片（计算机网络入门教程 / 手机被盗应急指南 / 师生冲突对比 / 家庭教育·Switch 退货讨论）译法直接沿用账号内 TSV 多语站字典，零中文兜底。
+- 顺手修好本仓长期存在的 i18n 基线错位：旧 zh.json 是按 CRLF 源页扫出的位置键，CI（LF checkout）下 `verify-i18n` 必然判红（122 文本漂移 + 16 新增键 + 7 陈旧键）。本次用 LF 归一化重扫、按中文文本匹配迁移全部旧译文、只给新增键补译文，并加 `.gitattributes`（`* text=auto eol=lf`）锁定跨平台换行符，本地与 CI 全绿。
+- 校验：verify-i18n（3 语 × 5 页 × 369 键，故障注入 7/7）、verify-friendlinks、verify-readme-i18n（故障注入 3/3）全绿；LF checkout 往返复验通过。
+
 ## 2026-12-10 · 新增 Android 每日打卡提醒友链
 
 - 全站友链区新增 https://github.com/dujeongil-galaxy/android-daily-checkin-reminder，与账号下其他仓库相互挂链；多语页面按语种显示卡片文案。
