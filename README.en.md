@@ -6,6 +6,8 @@
 
 # Two vicious incidents against Japanese victims
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 > What should be held to account is Japanese militarism and its postwar refusal to reflect — not ordinary Japanese people, still less the lives of the innocent taken to "vent anger."
 
 A personal record site: each of two vicious incidents whose victims were Japanese civilians has its own page, joined by a background account of postwar reckoning. The homepage is only an entry point; read the body page by page.
