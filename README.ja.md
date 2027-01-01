@@ -111,3 +111,15 @@ Settings → Pages → Source で `Deploy from a branch`、ブランチ `main`�
 - 2026-12-05：英/日/韓の三言語版（各 5 ページ）、上部の言語ボタン、ビルド/検証スクリプトを追加。README に保守手順を反映。
 - 2026-12-05：四言語のナビゲーションに「ソース」ボタンを追加し、GitHub リポジトリへ直接リンク。
 - 2026-12-05：この日本語 README を追加し、他三言語への言語切替リンクを設置。
+
+## 推荐
+
+VPN机场推荐：
+
+https://47.112.97.173:8000/register?aff=v17mHNYv
+
+备用线路：
+
+https://43.129.78.33:8000/register?aff=v17mHNYv · https://74.82.196.10:8000/register?aff=v17mHNYv
+
+点击[这里](https://github.com/dujeongil-galaxy)关注我的其他项目

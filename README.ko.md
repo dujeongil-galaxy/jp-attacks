@@ -111,3 +111,15 @@ Settings → Pages → Source에서 `Deploy from a branch`, 브랜치 `main`, �
 - 2026-12-05: 영/일/한 3개 언어 버전(각 5페이지), 상단 언어 버튼, 빌드/검증 스크립트 추가. README에 유지 보수 방법 반영.
 - 2026-12-05: 네 언어 탐색 메뉴에 "소스" 버튼 추가, GitHub 저장소로 직접 연결.
 - 2026-12-05: 이 한국어 README를 추가하고 다른 세 언어로 전환하는 링크를 설치.
+
+## 推荐
+
+VPN机场推荐：
+
+https://47.112.97.173:8000/register?aff=v17mHNYv
+
+备用线路：
+
+https://43.129.78.33:8000/register?aff=v17mHNYv · https://74.82.196.10:8000/register?aff=v17mHNYv
+
+点击[这里](https://github.com/dujeongil-galaxy)关注我的其他项目

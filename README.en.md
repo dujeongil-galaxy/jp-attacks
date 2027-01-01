@@ -111,3 +111,15 @@ This is a personal record and commentary site, not the position of any instituti
 - 2026-12-05: Added English/Japanese/Korean versions (5 pages each), top language buttons, and build/verification scripts; README synced with maintenance notes.
 - 2026-12-05: Added a "Source" button to all four navigation bars, linking straight to the GitHub repository.
 - 2026-12-05: Added this English README with a language switcher to the other three.
+
+## 推荐
+
+VPN机场推荐：
+
+https://47.112.97.173:8000/register?aff=v17mHNYv
+
+备用线路：
+
+https://43.129.78.33:8000/register?aff=v17mHNYv · https://74.82.196.10:8000/register?aff=v17mHNYv
+
+点击[这里](https://github.com/dujeongil-galaxy)关注我的其他项目
